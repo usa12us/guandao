@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build/
+# 不提交任何本机 SDK 路径、签名文件或密钥
+*.jks
+*.keystore
+keystore.properties

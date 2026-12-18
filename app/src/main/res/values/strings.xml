@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">惯导教学演示</string>
+    <string name="disclaimer">【教学演示声明】本软件仅用于惯性导航原理课程演示，不是可替代专业船用惯导或高精度导航设备的产品。
+手机 MEMS 惯性器件存在噪声、零偏和安装误差，纯惯导的速度与位置误差会随时间累积。
+本演示忽略地球自转、哥氏项和地球曲率高阶项，仅采用简化捷联惯导模型。</string>
+    <string name="relative_heading_hint">当前为相对航向（零点由装订航向决定），不代表真实地理北向。</string>
+    <string name="install_hint">安装方向：屏幕朝上水平固定，手机顶部指向载体前进方向；一次实验期间不要改变手机方向。</string>
+</resources>
